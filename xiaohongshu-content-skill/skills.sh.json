@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "内容运营",
+      "description": "Skills for generating content calendars, social media copy, and content operations workflows.",
+      "skills": [
+        "xiaohongshu-content-calendar"
+      ]
+    }
+  ]
+}

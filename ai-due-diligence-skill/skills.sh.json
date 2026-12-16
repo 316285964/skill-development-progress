@@ -1,0 +1,13 @@
+{
+  "$schema": "https://skills.sh/schemas/skills.sh.schema.json",
+  "notGrouped": "bottom",
+  "groupings": [
+    {
+      "title": "投研尽调",
+      "description": "Skills for generating due diligence reports, financial analysis, and investment research.",
+      "skills": [
+        "ai-due-diligence-report"
+      ]
+    }
+  ]
+}
