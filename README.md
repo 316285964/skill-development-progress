@@ -1,6 +1,21 @@
 # Skill 开发进度中转站
 
-> 更新时间：2026-12-16
+> 更新时间：2026-12-19
+
+## 最新状态（2026-12-19 核查）
+
+| 渠道 | 现状 | 结论 |
+|------|------|------|
+| awesome-claude-skills 4 个 issue | 全部 open，零维护者回复；该仓库最后合并 PR 为 2026-05-22 | 渠道实际停摆，不再等 |
+| vercel-labs/skills 2 个 issue | 全部 open；该仓库是 CLI 代码库不是收录台 | 提 issue 走错门，无效 |
+| skills.sh 详情页 | 四个仓库全部 404（/316285964/<repo>） | 未收录；收录靠 CLI 安装遥测，不靠审核 |
+| ClawHub | 按 owner 与关键词均搜不到 | 未公开上架 |
+| SkillHub | 目录 3041 个 skill；搜索接口本机超时/500 | 需登录后台核对 |
+| openworkbuddy.com | 停放域名，跳 /lander | 不是平台，待办作废 |
+
+**今日修复**：skill-doctor 的 SKILL.md frontmatter 里 `author` 重复，导致官方 CLI 直接拒收；同时 GitHub 仓库只传了 SKILL.md，脚本与规则全缺。已删除重复键、补齐 7 个文件、版本升至 1.1.1、推送 e6e39c1，复验通过（Found 1 skill）。
+
+详见 `03-进度核查-2026-12-19.md`。
 
 ## 目录结构
 
