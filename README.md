@@ -15,6 +15,8 @@
 
 **今日修复**：skill-doctor 的 SKILL.md frontmatter 里 `author` 重复，导致官方 CLI 直接拒收；同时 GitHub 仓库只传了 SKILL.md，脚本与规则全缺。已删除重复键、补齐 7 个文件、版本升至 1.1.1、推送 e6e39c1，复验通过（Found 1 skill）。
 
+**重传（2026-12-19）**：skill-doctor v1.1.1 已通过 CLI 提交到两个平台 —— SkillHub（skillId=376242，reviewStatus=pending）、ClawHub（status=pending-publication）。SkillHub 上其余三个 skill 均在线上（数字人口播 v1.0.3、尽调 v0.1.0、内容平台 v0.1.0）；ClawHub 上其余三个仍为空。
+
 详见 `03-进度核查-2026-12-19.md`。
 
 ## 目录结构
