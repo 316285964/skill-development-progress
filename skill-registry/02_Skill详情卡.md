@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 16:20 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 17:10 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -86,4 +86,18 @@
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
 - **备注**：四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。
+
+## 6. 天涯AI大模型接入助手（`magpie-a6api-setup`）
+
+- **英文展示名**：Tianya AI Model Access Assistant
+- **分类**：开发者工具 / 大模型接入与客户端配置
+- **一句话定位**：把兼容 OpenAI / Anthropic 的大模型 API 接进本机 AI 客户端（Claude Code、Codex、OpenCode、Qoder、CodeBuddy、WorkBuddy 等）：注册领额度、建令牌、装 Magpie、一条导入链接完成配置、命令行连接与验收，附环境体检、密钥自检、模型清单导出三个 Python 脚本。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | 1.2.1 | [magpie-a6api-setup](https://github.com/316285964/magpie-a6api-setup)（`SKILL.md`，分支 `main`） | — |
+| SkillHub | 审核中；2026-12-20 通过 CLI 提交：skillId 382438 / versionId 629980，fileCount 10；reviewStatus / contentAuditStatus / securityScanStatus 均为 pending | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
+
+- **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\magpie-a6api-setup`
+- **备注**：v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\magpie-a6api-setup-clean-20261220-v6.zip。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。
 
