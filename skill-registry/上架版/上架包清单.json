@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:28 +08:00",
+  "updated_at": "2026-12-20 19:17 +08:00",
   "dir": "C:\\Users\\Administrator\\Desktop\\中转站\\我的Skill登记簿\\上架版",
   "packages": [
     {
@@ -96,10 +96,10 @@
       "slug": "magpie-a6api-setup",
       "name_zh": "天涯AI大模型接入助手",
       "version": "1.2.1",
-      "channels": "SkillHub 审核中 v1.2.1（skillId 382438 / versionId 629980）；GitHub main v1.2.1；尚未上线",
+      "channels": "SkillHub 已上线 v1.2.1（2026-12-20 16:15 提交 / 17:26 过审上线；skillId 382438 / versionId 629980）；GitHub main v1.2.1",
       "path": "C:\\Users\\Administrator\\Desktop\\中转站\\我的Skill登记簿\\上架版\\magpie-a6api-setup\\magpie-a6api-setup-v1.2.1.zip",
       "source": "技能上架工具\\_发布包\\magpie-a6api-setup-clean-20261220-v6.zip（原件复制）",
-      "note": "干净版 v1.2.1 上架提交包（10 个文件，fileCount 与 SkillHub 提交记录一致）。GitHub main bc4d5762 比 zip 多一个后来补的 LICENSE，其余 10 个文件完全一致。私域版 magpie-a6api-setup-referral 不上架，故意未归档。",
+      "note": "干净版 v1.2.1 上架提交包（10 个文件，fileCount 与 SkillHub 提交记录一致）。与 GitHub main bc4d5762 比：zip 无 LICENSE，其余 10 个文件完全一致。SkillHub 线上包（382438/1.2.1.zip，另含 _meta.json）解包核对：10 个文件与本包逐字节相同，两份安全报告（Keen、Sanbu）均 benign。私域版 magpie-a6api-setup-referral 不上架，故意未归档。",
       "file": "magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip",
       "size": 26978,
       "files": 10,

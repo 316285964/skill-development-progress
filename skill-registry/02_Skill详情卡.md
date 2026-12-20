@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 17:35 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 19:20 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -102,9 +102,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.2.1 | [magpie-a6api-setup](https://github.com/316285964/magpie-a6api-setup)（`SKILL.md`，分支 `main`） | — |
-| SkillHub | 审核中；2026-12-20 通过 CLI 提交：skillId 382438 / versionId 629980，fileCount 10；reviewStatus / contentAuditStatus / securityScanStatus 均为 pending | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
+| SkillHub | 已上线；2026-12-20 16:15 提交、17:26 过审上线；skillId 382438 / versionId 629980，fileCount 10；Keen 与 Sanbu 安全报告均 benign；线上包（382438/1.2.1.zip）与干净版 v6 的 10 个文件逐字节一致（线上包另含 _meta.json） | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 1 / 安装 0 / 星标 0（2026-12-20） |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\magpie-a6api-setup`
 - **上架版归档**：`上架版\magpie-a6api-setup\magpie-a6api-setup-v1.2.1.zip`（v1.2.1，10 个文件，26,978 B，SHA256 `02dd9c272b65…`）
-- **备注**：v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\magpie-a6api-setup-clean-20261220-v6.zip。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。
+- **备注**：v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\magpie-a6api-setup-clean-20261220-v6.zip。SkillHub 已于 2026-12-20 17:26 过审上线（v1.2.1，下载 1）；ClawHub / WorkBuddy 尚未提交。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。
 

@@ -1,6 +1,6 @@
 # 我的 Skill 总表
 
-> 更新时间：2026-12-20 17:35 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
+> 更新时间：2026-12-20 19:20 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
 
 ## 一、一页看全（已上 GitHub 的 6 个 Skill）
 
@@ -11,7 +11,7 @@
 | 3 | 内容平台/短视频平台内容运营工作台 | `xiaohongshu-content-calendar` | Xiaohongshu/Douyin Content Operations Workbench | 市场营销 / 内容运营 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
 | 4 | AI调研分析报告生成器 | `ai-due-diligence-report` | AI Due Diligence Report Generator | 金融 / 投研调研 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
 | 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | 1.0.2 | live v1.0.2 | live v1.0.2 | WorkBuddy 已上架（使用 21 / 下载 6）；skills.sh 未收录（已提 issue） |
-| 6 | 天涯AI大模型接入助手 | `magpie-a6api-setup` | Tianya AI Model Access Assistant | 开发者工具 / 大模型接入与客户端配置 | 1.2.1 | 审核中 v1.2.1 | 未上架 | — |
+| 6 | 天涯AI大模型接入助手 | `magpie-a6api-setup` | Tianya AI Model Access Assistant | 开发者工具 / 大模型接入与客户端配置 | 1.2.1 | 已上线 v1.2.1 | 未上架 | — |
 
 ## 二、各市场链接（可直接点）
 
@@ -34,7 +34,7 @@
 | 内容平台/短视频平台内容运营工作台 | 16 | 0 | 75 | 2 | — | — | 0 |
 | AI调研分析报告生成器 | 12 | 0 | 77 | 2 | — | — | 0 |
 | 免费素材下载器 | 0 | 0 | 0 | 0 | 21 | 6 | 0 |
-| 天涯AI大模型接入助手 | 0 | 0 | — | — | — | — | 0 |
+| 天涯AI大模型接入助手 | 1 | 0 | — | — | — | — | 0 |
 
 > ⚠️ ClawHub 的下载数刚上线几小时内从 0 一起跳到 71~74，口径疑似含平台内部抓取，暂不能当真实用户需求；SkillHub 的下载数（12~72）更接近真实累计。
 
