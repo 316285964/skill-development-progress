@@ -1,6 +1,6 @@
 # 我的 Skill 总表
 
-> 更新时间：2026-12-20 12:15 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
+> 更新时间：2026-12-20 12:35 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
 
 ## 一、一页看全（已上 GitHub 的 5 个 Skill）
 
@@ -10,7 +10,7 @@
 | 2 | 天涯数字人口播 | `tianya-digital-human-koubo` | Tianya Digital Human Talking-Head | 内容创作 / 数字人口播视频 | 1.0.3 | live v1.0.3 | 扫描失败待重跑 | skills.sh 未收录（已提 issue） |
 | 3 | 内容平台/短视频平台内容运营工作台 | `xiaohongshu-content-calendar` | Xiaohongshu/Douyin Content Operations Workbench | 市场营销 / 内容运营 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
 | 4 | AI调研分析报告生成器 | `ai-due-diligence-report` | AI Due Diligence Report Generator | 金融 / 投研调研 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
-| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | （frontmatter 未写 version） | 未上架 | 未上架 | WorkBuddy 已提交审核（2026-12-09，状态待核） |
+| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | （frontmatter 未写 version） | 未上架 | 未上架 | WorkBuddy 已上架 |
 
 ## 二、各市场链接（可直接点）
 

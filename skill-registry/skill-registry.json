@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 12:15 +08:00",
+  "updated_at": "2026-12-20 12:35 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -214,13 +214,13 @@
           "downloads": null
         },
         "workbuddy": {
-          "status": "已提交审核（2026-12-09，状态待核）",
+          "status": "已上架",
           "version": "1.0.0",
-          "note": "技能 ID os_1f794de915ca7332，市场名 免费素材下载器，分类 效率工具，免费"
+          "note": "2026-12-09 提交 v1.0.0，2026-12-20 用户确认已成功上架；技能 ID os_1f794de915ca7332，市场名 免费素材下载器，分类 效率工具，免费"
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\免费素材下载器_上架\\free-stock-downloader-v1.0.2.zip",
-      "notes": "本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。"
+      "notes": "WorkBuddy 已上架 v1.0.0；本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。"
     }
   ],
   "non_skill_repos": [

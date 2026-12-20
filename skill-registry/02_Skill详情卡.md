@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 12:15 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 12:35 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -81,8 +81,8 @@
 | GitHub | 已推送 | （frontmatter 未写 version） | [free-stock-downloader](https://github.com/316285964/free-stock-downloader)（`SKILL.md`，分支 `main`） | — |
 | SkillHub | 未上架 | — | — | — |
 | ClawHub | 未上架 | — | — | — |
-| WorkBuddy | 已提交审核（2026-12-09，状态待核） | 1.0.0 | — | — |
+| WorkBuddy | 已上架 | 1.0.0 | — | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
-- **备注**：本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。
+- **备注**：WorkBuddy 已上架 v1.0.0；本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。
 
