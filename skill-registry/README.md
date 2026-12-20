@@ -1,6 +1,6 @@
 # 我的 Skill 登记簿
 
-> 更新时间：2026-12-20 15:40 +08:00
+> 更新时间：2026-12-20 16:20 +08:00
 > 用途：心中有数——我做了哪些 Skill、在哪个 GitHub 仓库、上架到哪些市场、现在是什么版本、数据如何、还缺什么。
 
 ## 文件说明
@@ -31,7 +31,7 @@
 | ClawHub（clawhub.ai） | clawhub CLI 发布，自动安全扫描 | downloads / installs / stars / comments / versions |
 | skills.sh | `npx skills add` 安装遥测驱动，靠被安装被索引 | installs（CLI 安装次数） |
 | awesome-claude-skills | GitHub issue 提交，人工收录 | 无平台计数（看星标） |
-| WorkBuddy 开放平台 | 网页上传、人工审核 | 平台后台数据（未公开 API） |
+| WorkBuddy 开放平台 | 网页上传、人工审核 | 使用量 / 下载量（作者后台数据，平台未公开统计口径；本轮免费素材下载器：使用 21 / 下载 6） |
 
 ## 维护规则（建议）
 
