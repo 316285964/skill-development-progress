@@ -82,6 +82,7 @@
 | SkillHub | live；2026-12-20 提交并过审：skillId 382379 / versionId 629885，安全审核 benign | 1.0.2 | https://skillhub.cn/skills/free-stock-downloader | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
 | ClawHub | live；2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a | 1.0.2 | https://clawhub.ai/316285964/skills/free-stock-downloader | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
 | WorkBuddy | 已上架 | 1.0.0 | — | — |
+| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3215 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
 - **备注**：四平台上架：WorkBuddy v1.0.0（已上架）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。
