@@ -1,6 +1,6 @@
 # 我的 Skill 总表
 
-> 更新时间：2026-12-20 15:40 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
+> 更新时间：2026-12-20 16:20 +08:00｜口径：以 GitHub 上的 SKILL.md `version` 为基准，各平台单独标注实际版本
 
 ## 一、一页看全（已上 GitHub 的 5 个 Skill）
 
@@ -10,7 +10,7 @@
 | 2 | 天涯数字人口播 | `tianya-digital-human-koubo` | Tianya Digital Human Talking-Head | 内容创作 / 数字人口播视频 | 1.0.3 | live v1.0.3 | 扫描失败待重跑 v1.0.4 | skills.sh 未收录（已提 issue） |
 | 3 | 内容平台/短视频平台内容运营工作台 | `xiaohongshu-content-calendar` | Xiaohongshu/Douyin Content Operations Workbench | 市场营销 / 内容运营 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
 | 4 | AI调研分析报告生成器 | `ai-due-diligence-report` | AI Due Diligence Report Generator | 金融 / 投研调研 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
-| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | 1.0.2 | live v1.0.2 | live v1.0.2 | WorkBuddy 已上架；skills.sh 未收录（已提 issue） |
+| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | 1.0.2 | live v1.0.2 | live v1.0.2 | WorkBuddy 已上架（使用 21 / 下载 6）；skills.sh 未收录（已提 issue） |
 
 ## 二、各市场链接（可直接点）
 
@@ -25,13 +25,13 @@
 ## 三、平台数据快照（
 2026-12-20 查）
 
-| Skill | SkillHub 下载 | SkillHub 安装 | ClawHub 下载 | ClawHub 安装 | 星标 |
-|---|---|---|---|---|---|
-| 天涯技能上架体检器 | 16 | 0 | 73 | 1 | 0 |
-| 天涯数字人口播 | 72 | 0 | 0 | 0 | 0 |
-| 内容平台/短视频平台内容运营工作台 | 16 | 0 | 75 | 2 | 0 |
-| AI调研分析报告生成器 | 12 | 0 | 77 | 2 | 0 |
-| 免费素材下载器 | 0 | 0 | 0 | 0 | 0 |
+| Skill | SkillHub 下载 | SkillHub 安装 | ClawHub 下载 | ClawHub 安装 | WorkBuddy 使用 | WorkBuddy 下载 | 星标 |
+|---|---|---|---|---|---|---|---|
+| 天涯技能上架体检器 | 16 | 0 | 73 | 1 | — | — | 0 |
+| 天涯数字人口播 | 72 | 0 | 0 | 0 | — | — | 0 |
+| 内容平台/短视频平台内容运营工作台 | 16 | 0 | 75 | 2 | — | — | 0 |
+| AI调研分析报告生成器 | 12 | 0 | 77 | 2 | — | — | 0 |
+| 免费素材下载器 | 0 | 0 | 0 | 0 | 21 | 6 | 0 |
 
 > ⚠️ ClawHub 的下载数刚上线几小时内从 0 一起跳到 71~74，口径疑似含平台内部抓取，暂不能当真实用户需求；SkillHub 的下载数（12~72）更接近真实累计。
 
@@ -42,7 +42,7 @@
 | GitHub | `316285964` | 仓库都在这里 |
 | SkillHub | `user_a2dd11c0`（展示名：天涯） | 个人主页 https://skillhub.cn/@user_a2dd11c0 |
 | ClawHub | `316285964` | 个人主页 https://clawhub.ai/316285964 |
-| WorkBuddy 开放平台 | 天涯（张小国/个人） | 已上架 免费素材下载器 v1.0.0 |
+| WorkBuddy 开放平台 | 天涯（分享页作者名 tl天涯） | 已上架 免费素材下载器 v1.0.2（使用量 21 / 下载量 6） |
 | skills.sh / awesome-claude-skills | — | 走 GitHub issue 申请，不算账号上架 |
 
 ## 五、当前未完成的申请（issue 追踪）
