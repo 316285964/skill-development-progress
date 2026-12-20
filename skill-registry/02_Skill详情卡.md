@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 17:20 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 17:35 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -17,6 +17,8 @@
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2584 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\skill-doctor`
+- **上架版归档**：`上架版\tianya-skill-doctor\tianya-skill-doctor-v1.1.1.zip`（v1.1.1，10 个文件，26,306 B，SHA256 `a3df866043c1…`）
+- **上架版归档**：`上架版\tianya-skill-doctor\tianya-skill-doctor-v1.1.1-clawhub.zip`（v1.1.1，10 个文件，26,846 B，SHA256 `9426377a7658…`）
 - **备注**：ClawHub/ SkillHub 均已上线；版本号 1.1.1 三处一致。本地另有上架压缩包 skill-doctor-publish-20261219.zip。
 
 ## 2. 天涯数字人口播（`tianya-digital-human-koubo`）
@@ -34,6 +36,7 @@
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2580 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\天涯·数字人口播\tianya-digital-human-koubo`
+- **上架版归档**：`上架版\tianya-digital-human-koubo\tianya-digital-human-koubo-v1.0.3.zip`（v1.0.3，56 个文件，1,681,551 B，SHA256 `2f710b8dd5fb…`）
 - **备注**：版本注意：GitHub/SkillHub 为 1.0.3；ClawHub 为触发扫描重发过 1.0.4（内容同 1.0.3），尚未过审。包内 templates.pack.md（1.57MB，实为 zip）被怀疑是扫描器失败原因。
 
 ## 3. 内容平台/短视频平台内容运营工作台（`xiaohongshu-content-calendar`）
@@ -51,6 +54,7 @@
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2578 | — |
 
 - **本地最新位置**：`以 GitHub 为准`
+- **上架版归档**：`上架版\xiaohongshu-content-calendar\xiaohongshu-content-calendar-v0.1.0.zip`（v0.1.0，4 个文件，4,787 B，SHA256 `f79fd6e1bf73…`）
 - **备注**：ClawHub 显示名已改为「内容平台内容运营工作台」。
 
 ## 4. AI调研分析报告生成器（`ai-due-diligence-report`）
@@ -68,6 +72,7 @@
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2577 | — |
 
 - **本地最新位置**：`以 GitHub 为准`
+- **上架版归档**：`上架版\ai-due-diligence-report\ai-due-diligence-report-v0.1.0.zip`（v0.1.0，4 个文件，4,792 B，SHA256 `6fe0af1024c3…`）
 - **备注**：ClawHub 显示名「AI调研分析报告生成器」。
 
 ## 5. 免费素材下载器（`free-stock-downloader`）
@@ -85,6 +90,7 @@
 | skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3215 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
+- **上架版归档**：`上架版\free-stock-downloader\free-stock-downloader-v1.0.2.zip`（v1.0.2，28 个文件，64,138 B，SHA256 `4a8b911f77a9…`）
 - **备注**：四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。
 
 ## 6. 天涯AI大模型接入助手（`magpie-a6api-setup`）
@@ -99,5 +105,6 @@
 | SkillHub | 审核中；2026-12-20 通过 CLI 提交：skillId 382438 / versionId 629980，fileCount 10；reviewStatus / contentAuditStatus / securityScanStatus 均为 pending | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\magpie-a6api-setup`
+- **上架版归档**：`上架版\magpie-a6api-setup\magpie-a6api-setup-v1.2.1.zip`（v1.2.1，10 个文件，26,978 B，SHA256 `02dd9c272b65…`）
 - **备注**：v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\magpie-a6api-setup-clean-20261220-v6.zip。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。
 

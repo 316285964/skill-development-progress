@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 17:20 +08:00",
+  "updated_at": "2026-12-20 17:35 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -48,7 +48,23 @@
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\技能上架工具\\skill-doctor",
-      "notes": "ClawHub/ SkillHub 均已上线；版本号 1.1.1 三处一致。本地另有上架压缩包 skill-doctor-publish-20261219.zip。"
+      "notes": "ClawHub/ SkillHub 均已上线；版本号 1.1.1 三处一致。本地另有上架压缩包 skill-doctor-publish-20261219.zip。",
+      "release_archive": [
+        {
+          "file": "上架版/tianya-skill-doctor/tianya-skill-doctor-v1.1.1.zip",
+          "version": "1.1.1",
+          "size": 26306,
+          "files": 10,
+          "sha256": "a3df866043c1cc2a301bb762fb9f26134ae678ea651778f07bb7e97357f823de"
+        },
+        {
+          "file": "上架版/tianya-skill-doctor/tianya-skill-doctor-v1.1.1-clawhub.zip",
+          "version": "1.1.1",
+          "size": 26846,
+          "files": 10,
+          "sha256": "9426377a7658d81042d1a5042f57713cd3e91775b2c56131aeb3ea196957f742"
+        }
+      ]
     },
     {
       "slug": "tianya-digital-human-koubo",
@@ -93,7 +109,16 @@
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\天涯·数字人口播\\tianya-digital-human-koubo",
-      "notes": "版本注意：GitHub/SkillHub 为 1.0.3；ClawHub 为触发扫描重发过 1.0.4（内容同 1.0.3），尚未过审。包内 templates.pack.md（1.57MB，实为 zip）被怀疑是扫描器失败原因。"
+      "notes": "版本注意：GitHub/SkillHub 为 1.0.3；ClawHub 为触发扫描重发过 1.0.4（内容同 1.0.3），尚未过审。包内 templates.pack.md（1.57MB，实为 zip）被怀疑是扫描器失败原因。",
+      "release_archive": [
+        {
+          "file": "上架版/tianya-digital-human-koubo/tianya-digital-human-koubo-v1.0.3.zip",
+          "version": "1.0.3",
+          "size": 1681551,
+          "files": 56,
+          "sha256": "2f710b8dd5fb82bdaa5aae93c1d6987299a01d984d2d7fc3385678c7a1722ca0"
+        }
+      ]
     },
     {
       "slug": "xiaohongshu-content-calendar",
@@ -139,7 +164,16 @@
         }
       },
       "local_path": "以 GitHub 为准",
-      "notes": "ClawHub 显示名已改为「内容平台内容运营工作台」。"
+      "notes": "ClawHub 显示名已改为「内容平台内容运营工作台」。",
+      "release_archive": [
+        {
+          "file": "上架版/xiaohongshu-content-calendar/xiaohongshu-content-calendar-v0.1.0.zip",
+          "version": "0.1.0",
+          "size": 4787,
+          "files": 4,
+          "sha256": "f79fd6e1bf7325f4987142a1de25ccdc87c6d19501c9e506ca6e0d8849afcd4e"
+        }
+      ]
     },
     {
       "slug": "ai-due-diligence-report",
@@ -185,7 +219,16 @@
         }
       },
       "local_path": "以 GitHub 为准",
-      "notes": "ClawHub 显示名「AI调研分析报告生成器」。"
+      "notes": "ClawHub 显示名「AI调研分析报告生成器」。",
+      "release_archive": [
+        {
+          "file": "上架版/ai-due-diligence-report/ai-due-diligence-report-v0.1.0.zip",
+          "version": "0.1.0",
+          "size": 4792,
+          "files": 4,
+          "sha256": "6fe0af1024c3fe43b611f6c2c826183ae77bf299b332d4b4d61db27a707eac97"
+        }
+      ]
     },
     {
       "slug": "free-stock-downloader",
@@ -237,7 +280,16 @@
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\免费素材下载器_上架\\free-stock-downloader-v1.0.2.zip",
-      "notes": "四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。"
+      "notes": "四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。",
+      "release_archive": [
+        {
+          "file": "上架版/free-stock-downloader/free-stock-downloader-v1.0.2.zip",
+          "version": "1.0.2",
+          "size": 64138,
+          "files": 28,
+          "sha256": "4a8b911f77a9fde5533394f4985a38ced8a7d467d2e0db7a278f37fad0db845d"
+        }
+      ]
     },
     {
       "slug": "magpie-a6api-setup",
@@ -265,9 +317,23 @@
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\技能上架工具\\magpie-a6api-setup",
-      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。"
+      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。",
+      "release_archive": [
+        {
+          "file": "上架版/magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip",
+          "version": "1.2.1",
+          "size": 26978,
+          "files": 10,
+          "sha256": "02dd9c272b653383bbe0ddfe87b0c2428ddb1bd06e1143ce74277ab91f329c44"
+        }
+      ]
     }
   ],
+  "release_archive": {
+    "manifest": "上架版/README.md",
+    "updated_at": "2026-12-20 17:28 +08:00",
+    "packages": 7
+  },
   "non_skill_repos": [
     {
       "repo": "https://github.com/316285964/skill-development-progress",
