@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 15:40 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 16:20 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -81,9 +81,9 @@
 | GitHub | 已推送 | 1.0.2 | [free-stock-downloader](https://github.com/316285964/free-stock-downloader)（`SKILL.md`，分支 `main`） | — |
 | SkillHub | live；2026-12-20 提交并过审：skillId 382379 / versionId 629885，安全审核 benign | 1.0.2 | https://skillhub.cn/skills/free-stock-downloader | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
 | ClawHub | live；2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a | 1.0.2 | https://clawhub.ai/316285964/skills/free-stock-downloader | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
-| WorkBuddy | 已上架 | 1.0.0 | — | — |
+| WorkBuddy | 已上架；作者后台数据：使用量 21 / 下载量 6；分享页一句话简介「中文地名直接搜、每张图带出处台账、md5 去重、真解码校验（无解码器时诚实降级留痕）」；技能 ID os_1f794de915ca7332，分类 效率工具，免费 | 1.0.2 | https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs261220jlX7rSHYFInq31JWhQUqZy&share_way=link&sig=Hy1A8vkbuBGd7agh | 使用 21 / 下载 6（2026-12-20） |
 | skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3215 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
-- **备注**：四平台上架：WorkBuddy v1.0.0（已上架）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。
+- **备注**：四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。
 
