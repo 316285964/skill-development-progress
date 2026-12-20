@@ -1,6 +1,6 @@
 # 上架版发布包归档（上架包清单）
 
-> 更新时间：2026-12-20 19:17 +08:00｜位置：`我的Skill登记簿\上架版\`（每个 Skill 一个子目录）
+> 更新时间：2026-12-20 19:34 +08:00｜位置：`我的Skill登记簿\上架版\`（每个 Skill 一个子目录）
 > 用途：把每个已上架 / 已提交审核的 Skill 的「上架版」压缩包原件在登记簿里存一份，避免以后桌面目录改动、旧版混淆后找不到当时交上去的到底是哪一版。
 
 ## 一、上架包清单
@@ -13,7 +13,7 @@
 | 4 | `xiaohongshu-content-calendar` | 内容平台/短视频平台内容运营工作台 | 0.1.0 | SkillHub 已上线 v0.1.0；ClawHub 已上线 v0.1.0 | `xiaohongshu-content-calendar/xiaohongshu-content-calendar-v0.1.0.zip` | 4787 B | 4 | `f79fd6e1bf7325f4987142a1de25ccdc87c6d19501c9e506ca6e0d8849afcd4e` |
 | 5 | `ai-due-diligence-report` | AI调研分析报告生成器 | 0.1.0 | SkillHub 已上线 v0.1.0；ClawHub 已上线 v0.1.0 | `ai-due-diligence-report/ai-due-diligence-report-v0.1.0.zip` | 4792 B | 4 | `6fe0af1024c3fe43b611f6c2c826183ae77bf299b332d4b4d61db27a707eac97` |
 | 6 | `free-stock-downloader` | 免费素材下载器 | 1.0.2 | SkillHub 已上线 v1.0.2；ClawHub 已上线 v1.0.2；WorkBuddy 已上架 v1.0.2（使用 21 / 下载 6） | `free-stock-downloader/free-stock-downloader-v1.0.2.zip` | 64138 B | 28 | `4a8b911f77a9fde5533394f4985a38ced8a7d467d2e0db7a278f37fad0db845d` |
-| 7 | `magpie-a6api-setup` | 天涯AI大模型接入助手 | 1.2.1 | SkillHub 已上线 v1.2.1（2026-12-20 16:15 提交 / 17:26 过审上线；skillId 382438 / versionId 629980）；GitHub main v1.2.1 | `magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip` | 26978 B | 10 | `02dd9c272b653383bbe0ddfe87b0c2428ddb1bd06e1143ce74277ab91f329c44` |
+| 7 | `magpie-a6api-setup` | 天涯AI大模型接入助手 | 1.2.1 | SkillHub 已上线 v1.2.1（2026-12-20 17:26 过审）；ClawHub 已上线 v1.2.1（19:29 提交即 published）；GitHub main v1.2.1 | `magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip` | 26978 B | 10 | `02dd9c272b653383bbe0ddfe87b0c2428ddb1bd06e1143ce74277ab91f329c44` |
 
 > 校验：7 个 zip 全部 `zipfile.testzip()` 通过，且包内 `SKILL.md` frontmatter 的 `version` 与文件名/登记簿一致。
 

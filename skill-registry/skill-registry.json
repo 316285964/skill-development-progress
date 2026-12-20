@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 19:20 +08:00",
+  "updated_at": "2026-12-20 19:40 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -314,10 +314,28 @@
           "stars": 0,
           "checked_at": "2026-12-20",
           "detail": "2026-12-20 16:15 提交、17:26 过审上线；19:25 复核下载 2（含本人解包核对下载 1 次，核对前为 1）；skillId 382438 / versionId 629980，fileCount 10；Keen 与 Sanbu 安全报告均 benign；线上包（382438/1.2.1.zip）与干净版 v6 的 10 个文件逐字节一致（线上包另含 _meta.json）"
+        },
+        "clawhub": {
+          "status": "已上线",
+          "version": "1.2.1",
+          "url": "https://clawhub.ai/316285964/skills/magpie-a6api-setup",
+          "downloads": 0,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20",
+          "detail": "2026-12-20 19:29 通过 clawhub CLI 提交，随即 stage=published（clawscan/trufflehog 通过）；versionId k977dmbhsfm0ag79h7nv6385j58mfrxy，fileCount 10；topics：claude-skills, agent-skills, llm-api, client-config, magpie"
+        },
+        "skills_sh": {
+          "status": "未收录（已提 issue）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3219"
+        },
+        "awesome_claude_skills": {
+          "status": "未收录（issue 开启）",
+          "issue": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2598"
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\技能上架工具\\magpie-a6api-setup",
-      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。SkillHub 已于 2026-12-20 17:26 过审上线（v1.2.1；19:25 复核下载 2，含本人核对下载 1 次）；ClawHub / WorkBuddy 尚未提交。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。",
+      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。SkillHub 已于 2026-12-20 17:26 过审上线（v1.2.1；19:25 复核下载 2，含本人核对下载 1 次）；ClawHub 19:29 提交即 published（v1.2.1，下载 0）；skills.sh（issue #3219）与 awesome-claude-skills（issue #2598）已提；WorkBuddy 待网页手工上传 v6 包。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。",
       "release_archive": [
         {
           "file": "上架版/magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip",
@@ -331,7 +349,7 @@
   ],
   "release_archive": {
     "manifest": "上架版/README.md",
-    "updated_at": "2026-12-20 19:17 +08:00",
+    "updated_at": "2026-12-20 19:34 +08:00",
     "packages": 7
   },
   "non_skill_repos": [
@@ -405,6 +423,18 @@
       "number": 2584,
       "title": "Skill submission: tianya-skill-doctor",
       "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2584"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "number": 3219,
+      "title": "Request skills.sh listing: magpie-a6api-setup (天涯AI大模型接入助手)",
+      "url": "https://github.com/vercel-labs/skills/issues/3219"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "number": 2598,
+      "title": "Skill submission: magpie-a6api-setup (天涯AI大模型接入助手)",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2598"
     }
   ]
 }
