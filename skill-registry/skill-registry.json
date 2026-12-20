@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 15:40 +08:00",
+  "updated_at": "2026-12-20 16:20 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -227,12 +227,17 @@
         },
         "workbuddy": {
           "status": "已上架",
-          "version": "1.0.0",
-          "note": "2026-12-09 提交 v1.0.0，2026-12-20 用户确认已成功上架；技能 ID os_1f794de915ca7332，市场名 免费素材下载器，分类 效率工具，免费"
+          "version": "1.0.2",
+          "url": "https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs261220jlX7rSHYFInq31JWhQUqZy&share_way=link&sig=Hy1A8vkbuBGd7agh",
+          "usage": 21,
+          "downloads": 6,
+          "author": "tl天涯",
+          "checked_at": "2026-12-20",
+          "detail": "作者后台数据：使用量 21 / 下载量 6；分享页一句话简介「中文地名直接搜、每张图带出处台账、md5 去重、真解码校验（无解码器时诚实降级留痕）」；技能 ID os_1f794de915ca7332，分类 效率工具，免费"
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\免费素材下载器_上架\\free-stock-downloader-v1.0.2.zip",
-      "notes": "四平台上架：WorkBuddy v1.0.0（已上架）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。"
+      "notes": "四平台上架：WorkBuddy v1.0.2（已上架，使用量 21 / 下载量 6，作者显示名 tl天涯）、SkillHub v1.0.2（已上线）、ClawHub v1.0.2（已上线）、GitHub v1.0.2；skills.sh 待被安装遥测收录。WorkBuddy 版本此前登记为 1.0.0，本轮回填为分享页显示的 1.0.2。"
     }
   ],
   "non_skill_repos": [
