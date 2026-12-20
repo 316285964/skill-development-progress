@@ -1,0 +1,293 @@
+{
+  "updated_at": "2026-12-20 12:15 +08:00",
+  "accounts": {
+    "github": "316285964",
+    "skillhub": "user_a2dd11c0",
+    "clawhub": "316285964",
+    "workbuddy": "天涯"
+  },
+  "skills": [
+    {
+      "slug": "tianya-skill-doctor",
+      "name_zh": "天涯技能上架体检器",
+      "name_en": "Tianya Skill Doctor",
+      "category": "开发者工具 / Skill 上架",
+      "summary": "上架前给 skill 做一次完整体检：frontmatter 与 YAML 格式、文件数与白名单、平台审核规则预演，自动备好 LICENSE/CHANGELOG/README 模板，并给发布步骤指引。",
+      "github": {
+        "repo": "https://github.com/316285964/tianya-skill-doctor",
+        "path": "SKILL.md",
+        "branch": "main",
+        "version": "1.1.1"
+      },
+      "platforms": {
+        "skillhub": {
+          "status": "live",
+          "version": "1.1.1",
+          "url": "https://skillhub.cn/skills/tianya-skill-doctor",
+          "downloads": 16,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "clawhub": {
+          "status": "live",
+          "version": "1.1.1",
+          "url": "https://clawhub.ai/316285964/skills/tianya-skill-doctor",
+          "downloads": 71,
+          "installs": 1,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "skills_sh": {
+          "status": "未收录（已提 issue）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3166"
+        },
+        "awesome_claude_skills": {
+          "status": "未收录（issue 开启）",
+          "issue": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2584"
+        }
+      },
+      "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\技能上架工具\\skill-doctor",
+      "notes": "ClawHub/ SkillHub 均已上线；版本号 1.1.1 三处一致。本地另有上架压缩包 skill-doctor-publish-20261219.zip。"
+    },
+    {
+      "slug": "tianya-digital-human-koubo",
+      "name_zh": "天涯数字人口播",
+      "name_en": "Tianya Digital Human Talking-Head",
+      "name_en_note": "英文名未在 frontmatter 单列，按中文名意译登记，待统一",
+      "category": "内容创作 / 数字人口播视频",
+      "summary": "用固定的数字人形象做口播视频；本地 ComfyUI 路线（形象参考图 + 声音直接喂 MiniMax H3）不花积分，或云端 Renoise Grok Video 1.5；内置 48 个包装组件，写稿→生成→回听→对齐→Remotion 剪辑→封面。",
+      "github": {
+        "repo": "https://github.com/316285964/tianya-digital-human-koubo",
+        "path": "SKILL.md",
+        "branch": "master",
+        "version": "1.0.3"
+      },
+      "platforms": {
+        "skillhub": {
+          "status": "live",
+          "version": "1.0.3",
+          "url": "https://skillhub.cn/skills/tianya-digital-human-koubo",
+          "downloads": 72,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "clawhub": {
+          "status": "扫描失败待重跑",
+          "version": "1.0.4",
+          "url": "https://clawhub.ai/316285964/skills/tianya-digital-human-koubo",
+          "downloads": 0,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20",
+          "detail": "1.0.3/1.0.4 两次 clawscan failed（scanner_incomplete，非内容问题）；已提 issue #5326 请平台重跑"
+        },
+        "skills_sh": {
+          "status": "未收录（已提 issue）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3154"
+        },
+        "awesome_claude_skills": {
+          "status": "未收录（issue 开启）",
+          "issue": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2580"
+        }
+      },
+      "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\天涯·数字人口播\\tianya-digital-human-koubo",
+      "notes": "版本注意：GitHub/SkillHub 为 1.0.3；ClawHub 为触发扫描重发过 1.0.4（内容同 1.0.3），尚未过审。包内 templates.pack.md（1.57MB，实为 zip）被怀疑是扫描器失败原因。"
+    },
+    {
+      "slug": "xiaohongshu-content-calendar",
+      "name_zh": "内容平台/短视频平台内容运营工作台",
+      "name_en": "Xiaohongshu/Douyin Content Operations Workbench",
+      "category": "市场营销 / 内容运营",
+      "summary": "输入产品或赛道，自动产出 7 天内容日历、发布文案、封面文案；覆盖选题→脚本→文案→排期→复盘。",
+      "github": {
+        "repo": "https://github.com/316285964/xiaohongshu-content-skill",
+        "path": "skills/xiaohongshu-content-calendar/SKILL.md",
+        "branch": "master",
+        "version": "0.1.0",
+        "also_in": [
+          "https://github.com/316285964/my-skills-collection"
+        ]
+      },
+      "platforms": {
+        "skillhub": {
+          "status": "live",
+          "version": "0.1.0",
+          "url": "https://skillhub.cn/skills/xiaohongshu-content-calendar",
+          "downloads": 16,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "clawhub": {
+          "status": "live",
+          "version": "0.1.0",
+          "url": "https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar",
+          "downloads": 73,
+          "installs": 2,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "skills_sh": {
+          "status": "未收录（已提 issue，合集仓库）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3150"
+        },
+        "awesome_claude_skills": {
+          "status": "未收录（issue 开启）",
+          "issue": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2578"
+        }
+      },
+      "local_path": "以 GitHub 为准",
+      "notes": "ClawHub 显示名已改为「内容平台内容运营工作台」。"
+    },
+    {
+      "slug": "ai-due-diligence-report",
+      "name_zh": "AI调研分析报告生成器",
+      "name_en": "AI Due Diligence Report Generator",
+      "category": "金融 / 投研调研",
+      "summary": "输入公司名或证券标识，自动产出结构化调研分析报告初稿：企业注册信息、经营数据、股东结构、公开信息风险、行业对标、决策建议。",
+      "github": {
+        "repo": "https://github.com/316285964/ai-due-diligence-skill",
+        "path": "skills/ai-due-diligence-report/SKILL.md",
+        "branch": "master",
+        "version": "0.1.0",
+        "also_in": [
+          "https://github.com/316285964/my-skills-collection"
+        ]
+      },
+      "platforms": {
+        "skillhub": {
+          "status": "live",
+          "version": "0.1.0",
+          "url": "https://skillhub.cn/skills/ai-due-diligence-report",
+          "downloads": 12,
+          "installs": 0,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "clawhub": {
+          "status": "live",
+          "version": "0.1.0",
+          "url": "https://clawhub.ai/316285964/skills/ai-due-diligence-report",
+          "downloads": 74,
+          "installs": 1,
+          "stars": 0,
+          "checked_at": "2026-12-20"
+        },
+        "skills_sh": {
+          "status": "未收录（已提 issue，合集仓库）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3150"
+        },
+        "awesome_claude_skills": {
+          "status": "未收录（issue 开启）",
+          "issue": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2577"
+        }
+      },
+      "local_path": "以 GitHub 为准",
+      "notes": "ClawHub 显示名「AI调研分析报告生成器」。"
+    },
+    {
+      "slug": "free-stock-downloader",
+      "name_zh": "免费素材下载器",
+      "name_en": "Free Stock Downloader",
+      "category": "效率工具 / 素材获取",
+      "summary": "从 7 个来源搜/下免费可商用图片、视频、音乐，写 provenance.json 出处台账（原页面、直链、作者、许可、md5）并按 md5 去重。",
+      "github": {
+        "repo": "https://github.com/316285964/free-stock-downloader",
+        "path": "SKILL.md",
+        "branch": "main",
+        "version": "（frontmatter 未写 version）",
+        "note": "GitHub 版落后于本地最新包：仓库 29 个文件，本地 v1.0.2 包文件更多、SKILL.md 已补 version/display_name 等字段"
+      },
+      "platforms": {
+        "skillhub": {
+          "status": "未上架",
+          "version": "",
+          "url": "",
+          "downloads": null
+        },
+        "clawhub": {
+          "status": "未上架",
+          "version": "",
+          "url": "",
+          "downloads": null
+        },
+        "workbuddy": {
+          "status": "已提交审核（2026-12-09，状态待核）",
+          "version": "1.0.0",
+          "note": "技能 ID os_1f794de915ca7332，市场名 免费素材下载器，分类 效率工具，免费"
+        }
+      },
+      "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\免费素材下载器_上架\\free-stock-downloader-v1.0.2.zip",
+      "notes": "本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。"
+    }
+  ],
+  "non_skill_repos": [
+    {
+      "repo": "https://github.com/316285964/skill-development-progress",
+      "role": "进度/复盘文档仓库（本登记簿也同步一份在这里）",
+      "is_skill": false
+    },
+    {
+      "repo": "https://github.com/316285964/my-skills-collection",
+      "role": "合集仓库：含 ai-due-diligence-report + xiaohongshu-content-calendar 两个 skill",
+      "is_skill": false
+    },
+    {
+      "repo": "https://github.com/316285964/fsd-tmp-probe",
+      "role": "私有临时探测仓库（free-stock-downloader 的探针）",
+      "is_skill": false
+    }
+  ],
+  "open_issues": [
+    {
+      "repo": "openclaw/clawhub",
+      "number": 5326,
+      "title": "Retry ClawScan for @316285964/tianya-digital-human-koubo 1.0.4: scanner_incomplete",
+      "url": "https://github.com/openclaw/clawhub/issues/5326"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "number": 3150,
+      "title": "Request skills.sh listing: 316285964/my-skills-collection (2 skills)",
+      "url": "https://github.com/vercel-labs/skills/issues/3150"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "number": 3154,
+      "title": "Request skills.sh listing: tianya-digital-human-koubo",
+      "url": "https://github.com/vercel-labs/skills/issues/3154"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "number": 3166,
+      "title": "Request skills.sh listing: tianya-skill-doctor",
+      "url": "https://github.com/vercel-labs/skills/issues/3166"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "number": 2577,
+      "title": "Skill submission: ai-due-diligence-report",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2577"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "number": 2578,
+      "title": "Skill submission: xiaohongshu-content-calendar",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2578"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "number": 2580,
+      "title": "Skill submission: tianya-digital-human-koubo",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2580"
+    },
+    {
+      "repo": "ComposioHQ/awesome-claude-skills",
+      "number": 2584,
+      "title": "Skill submission: tianya-skill-doctor",
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2584"
+    }
+  ]
+}

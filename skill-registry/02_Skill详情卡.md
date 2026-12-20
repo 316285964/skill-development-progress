@@ -1,0 +1,88 @@
+# 我的 Skill 详情卡
+
+> 更新时间：2026-12-20 12:15 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+
+## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
+
+- **英文展示名**：Tianya Skill Doctor
+- **分类**：开发者工具 / Skill 上架
+- **一句话定位**：上架前给 skill 做一次完整体检：frontmatter 与 YAML 格式、文件数与白名单、平台审核规则预演，自动备好 LICENSE/CHANGELOG/README 模板，并给发布步骤指引。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | 1.1.1 | [tianya-skill-doctor](https://github.com/316285964/tianya-skill-doctor)（`SKILL.md`，分支 `main`） | — |
+| SkillHub | live | 1.1.1 | https://skillhub.cn/skills/tianya-skill-doctor | 下载 16 / 安装 0 / 星标 0（2026-12-20） |
+| ClawHub | live | 1.1.1 | https://clawhub.ai/316285964/skills/tianya-skill-doctor | 下载 71 / 安装 1 / 星标 0（2026-12-20） |
+| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3166 | — |
+| awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2584 | — |
+
+- **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\skill-doctor`
+- **备注**：ClawHub/ SkillHub 均已上线；版本号 1.1.1 三处一致。本地另有上架压缩包 skill-doctor-publish-20261219.zip。
+
+## 2. 天涯数字人口播（`tianya-digital-human-koubo`）
+
+- **英文展示名**：Tianya Digital Human Talking-Head
+- **分类**：内容创作 / 数字人口播视频
+- **一句话定位**：用固定的数字人形象做口播视频；本地 ComfyUI 路线（形象参考图 + 声音直接喂 MiniMax H3）不花积分，或云端 Renoise Grok Video 1.5；内置 48 个包装组件，写稿→生成→回听→对齐→Remotion 剪辑→封面。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | 1.0.3 | [tianya-digital-human-koubo](https://github.com/316285964/tianya-digital-human-koubo)（`SKILL.md`，分支 `master`） | — |
+| SkillHub | live | 1.0.3 | https://skillhub.cn/skills/tianya-digital-human-koubo | 下载 72 / 安装 0 / 星标 0（2026-12-20） |
+| ClawHub | 扫描失败待重跑；1.0.3/1.0.4 两次 clawscan failed（scanner_incomplete，非内容问题）；已提 issue #5326 请平台重跑 | 1.0.4 | https://clawhub.ai/316285964/skills/tianya-digital-human-koubo | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
+| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3154 | — |
+| awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2580 | — |
+
+- **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\天涯·数字人口播\tianya-digital-human-koubo`
+- **备注**：版本注意：GitHub/SkillHub 为 1.0.3；ClawHub 为触发扫描重发过 1.0.4（内容同 1.0.3），尚未过审。包内 templates.pack.md（1.57MB，实为 zip）被怀疑是扫描器失败原因。
+
+## 3. 内容平台/短视频平台内容运营工作台（`xiaohongshu-content-calendar`）
+
+- **英文展示名**：Xiaohongshu/Douyin Content Operations Workbench
+- **分类**：市场营销 / 内容运营
+- **一句话定位**：输入产品或赛道，自动产出 7 天内容日历、发布文案、封面文案；覆盖选题→脚本→文案→排期→复盘。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | 0.1.0 | [xiaohongshu-content-skill](https://github.com/316285964/xiaohongshu-content-skill)（`skills/xiaohongshu-content-calendar/SKILL.md`，分支 `master`） | — |
+| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/xiaohongshu-content-calendar | 下载 16 / 安装 0 / 星标 0（2026-12-20） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar | 下载 73 / 安装 2 / 星标 0（2026-12-20） |
+| skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
+| awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2578 | — |
+
+- **本地最新位置**：`以 GitHub 为准`
+- **备注**：ClawHub 显示名已改为「内容平台内容运营工作台」。
+
+## 4. AI调研分析报告生成器（`ai-due-diligence-report`）
+
+- **英文展示名**：AI Due Diligence Report Generator
+- **分类**：金融 / 投研调研
+- **一句话定位**：输入公司名或证券标识，自动产出结构化调研分析报告初稿：企业注册信息、经营数据、股东结构、公开信息风险、行业对标、决策建议。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | 0.1.0 | [ai-due-diligence-skill](https://github.com/316285964/ai-due-diligence-skill)（`skills/ai-due-diligence-report/SKILL.md`，分支 `master`） | — |
+| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/ai-due-diligence-report | 下载 12 / 安装 0 / 星标 0（2026-12-20） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/ai-due-diligence-report | 下载 74 / 安装 1 / 星标 0（2026-12-20） |
+| skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
+| awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2577 | — |
+
+- **本地最新位置**：`以 GitHub 为准`
+- **备注**：ClawHub 显示名「AI调研分析报告生成器」。
+
+## 5. 免费素材下载器（`free-stock-downloader`）
+
+- **英文展示名**：Free Stock Downloader
+- **分类**：效率工具 / 素材获取
+- **一句话定位**：从 7 个来源搜/下免费可商用图片、视频、音乐，写 provenance.json 出处台账（原页面、直链、作者、许可、md5）并按 md5 去重。
+
+| 渠道 | 状态 | 版本 | 链接 | 数据 |
+|---|---|---|---|---|
+| GitHub | 已推送 | （frontmatter 未写 version） | [free-stock-downloader](https://github.com/316285964/free-stock-downloader)（`SKILL.md`，分支 `main`） | — |
+| SkillHub | 未上架 | — | — | — |
+| ClawHub | 未上架 | — | — | — |
+| WorkBuddy | 已提交审核（2026-12-09，状态待核） | 1.0.0 | — | — |
+
+- **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
+- **备注**：本地最新 v1.0.2；GitHub 需要同步更新并补 version 字段；WorkBuddy 回执在 免费素材下载器_上架 文件夹。
+
