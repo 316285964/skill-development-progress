@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 19:40 +08:00",
+  "updated_at": "2026-12-20 19:45 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -335,7 +335,7 @@
         }
       },
       "local_path": "C:\\Users\\Administrator\\Desktop\\中转站\\技能上架工具\\magpie-a6api-setup",
-      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。SkillHub 已于 2026-12-20 17:26 过审上线（v1.2.1；19:25 复核下载 2，含本人核对下载 1 次）；ClawHub 19:29 提交即 published（v1.2.1，下载 0）；skills.sh（issue #3219）与 awesome-claude-skills（issue #2598）已提；WorkBuddy 待网页手工上传 v6 包。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。",
+      "notes": "v1.2.1 整改后上架：.ps1 改写为跨平台 Python（.py）；导入链接默认不带 Key；删除含 uncensored 模型名的 models.template.json；重写通用版 HTML；补 CHANGELOG；中文名加「天涯」。发布包：_发布包\\magpie-a6api-setup-clean-20261220-v6.zip。SkillHub 已于 2026-12-20 17:26 过审上线（v1.2.1；19:25 复核下载 2，含本人核对下载 1 次）；ClawHub 19:29 提交即 published（v1.2.1，下载 0）；skills.sh（issue #3219）与 awesome-claude-skills（issue #2598）已提；WorkBuddy 不走（用户 2026-12-20 决定：平台审核太慢，主走 SkillHub）。私域版 magpie-a6api-setup-referral 仅供朋友私域使用，不上架、不推 GitHub、未登记。",
       "release_archive": [
         {
           "file": "上架版/magpie-a6api-setup/magpie-a6api-setup-v1.2.1.zip",
