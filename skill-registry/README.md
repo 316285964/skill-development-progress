@@ -1,6 +1,6 @@
 # 我的 Skill 登记簿
 
-> 更新时间：2026-12-20 17:10 +08:00
+> 更新时间：2026-12-20 17:20 +08:00
 > 用途：心中有数——我做了哪些 Skill、在哪个 GitHub 仓库、上架到哪些市场、现在是什么版本、数据如何、还缺什么。
 
 ## 文件说明
@@ -33,8 +33,9 @@
 | awesome-claude-skills | GitHub issue 提交，人工收录 | 无平台计数（看星标） |
 | WorkBuddy 开放平台 | 网页上传、人工审核 | 使用量 / 下载量（作者后台数据，平台未公开统计口径；本轮免费素材下载器：使用 21 / 下载 6） |
 
-## 维护规则（建议）
+## 维护规则
 
+0. **上架铁律（第一道关）**：任何 Skill 上架前，必须先用「天涯技能上架体检器（tianya-skill-doctor）」体检一遍 + 四相预演——`python scripts/doctor.py <skill目录> --platform both`、`python scripts/rehearse.py <skill目录> --platform both`；硬限制全达标、无白名单外扩展名、无文档-实现矛盾，才允许提交上架；不通过不上架。
 1. **先改 GitHub，再发平台**：改 SKILL.md 的 `version` → commit/push → 用同一个版本号发布各平台。
 2. **每次发布/过审/改版后**：更新 `skill-registry.json`（真源），再同步本文件夹三份副本：
    - 桌面：`C:\Users\Administrator\Desktop\中转站\我的Skill登记簿\`
