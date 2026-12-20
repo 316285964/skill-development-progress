@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 22:10 +08:00",
+  "updated_at": "2026-12-20 22:22 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -33,7 +33,7 @@
           "status": "live",
           "version": "1.1.1",
           "url": "https://clawhub.ai/316285964/skills/tianya-skill-doctor",
-          "downloads": 73,
+          "downloads": 79,
           "installs": 1,
           "stars": 0,
           "checked_at": "2026-12-20"
@@ -149,7 +149,7 @@
           "status": "live",
           "version": "0.1.0",
           "url": "https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar",
-          "downloads": 75,
+          "downloads": 83,
           "installs": 2,
           "stars": 0,
           "checked_at": "2026-12-20"
@@ -204,7 +204,7 @@
           "status": "live",
           "version": "0.1.0",
           "url": "https://clawhub.ai/316285964/skills/ai-due-diligence-report",
-          "downloads": 77,
+          "downloads": 84,
           "installs": 2,
           "stars": 0,
           "checked_at": "2026-12-20"

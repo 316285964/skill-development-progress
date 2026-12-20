@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 22:10 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-20 22:22 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.1.1 | [tianya-skill-doctor](https://github.com/316285964/tianya-skill-doctor)（`SKILL.md`，分支 `main`） | — |
 | SkillHub | live | 1.1.1 | https://skillhub.cn/skills/tianya-skill-doctor | 下载 17 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 1.1.1 | https://clawhub.ai/316285964/skills/tianya-skill-doctor | 下载 73 / 安装 1 / 星标 0（2026-12-20） |
+| ClawHub | live | 1.1.1 | https://clawhub.ai/316285964/skills/tianya-skill-doctor | 下载 79 / 安装 1 / 星标 0（2026-12-20） |
 | skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3166 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2584 | — |
 
@@ -49,7 +49,7 @@
 |---|---|---|---|---|
 | GitHub | 已推送 | 0.1.0 | [xiaohongshu-content-skill](https://github.com/316285964/xiaohongshu-content-skill)（`skills/xiaohongshu-content-calendar/SKILL.md`，分支 `master`） | — |
 | SkillHub | live | 0.1.0 | https://skillhub.cn/skills/xiaohongshu-content-calendar | 下载 17 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar | 下载 75 / 安装 2 / 星标 0（2026-12-20） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar | 下载 83 / 安装 2 / 星标 0（2026-12-20） |
 | skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2578 | — |
 
@@ -67,7 +67,7 @@
 |---|---|---|---|---|
 | GitHub | 已推送 | 0.1.0 | [ai-due-diligence-skill](https://github.com/316285964/ai-due-diligence-skill)（`skills/ai-due-diligence-report/SKILL.md`，分支 `master`） | — |
 | SkillHub | live | 0.1.0 | https://skillhub.cn/skills/ai-due-diligence-report | 下载 13 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/ai-due-diligence-report | 下载 77 / 安装 2 / 星标 0（2026-12-20） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/ai-due-diligence-report | 下载 84 / 安装 2 / 星标 0（2026-12-20） |
 | skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2577 | — |
 
