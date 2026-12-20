@@ -221,6 +221,10 @@
           "checked_at": "2026-12-20",
           "detail": "2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a"
         },
+        "skills_sh": {
+          "status": "未收录（已提 issue）",
+          "issue": "https://github.com/vercel-labs/skills/issues/3215"
+        },
         "workbuddy": {
           "status": "已上架",
           "version": "1.0.0",
@@ -272,6 +276,12 @@
       "number": 3166,
       "title": "Request skills.sh listing: tianya-skill-doctor",
       "url": "https://github.com/vercel-labs/skills/issues/3166"
+    },
+    {
+      "repo": "vercel-labs/skills",
+      "number": 3215,
+      "title": "Request skills.sh listing: free-stock-downloader",
+      "url": "https://github.com/vercel-labs/skills/issues/3215"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
