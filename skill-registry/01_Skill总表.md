@@ -10,7 +10,7 @@
 | 2 | 天涯数字人口播 | `tianya-digital-human-koubo` | Tianya Digital Human Talking-Head | 内容创作 / 数字人口播视频 | 1.0.3 | live v1.0.3 | 扫描失败待重跑 v1.0.4 | skills.sh 未收录（已提 issue） |
 | 3 | 内容平台/短视频平台内容运营工作台 | `xiaohongshu-content-calendar` | Xiaohongshu/Douyin Content Operations Workbench | 市场营销 / 内容运营 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
 | 4 | AI调研分析报告生成器 | `ai-due-diligence-report` | AI Due Diligence Report Generator | 金融 / 投研调研 | 0.1.0 | live v0.1.0 | live v0.1.0 | skills.sh 未收录（已提 issue，合集仓库） |
-| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | 1.0.2 | live v1.0.2 | live v1.0.2 | WorkBuddy 已上架 |
+| 5 | 免费素材下载器 | `free-stock-downloader` | Free Stock Downloader | 效率工具 / 素材获取 | 1.0.2 | live v1.0.2 | live v1.0.2 | WorkBuddy 已上架；skills.sh 未收录（已提 issue） |
 
 ## 二、各市场链接（可直接点）
 
@@ -53,6 +53,7 @@
 | vercel-labs/skills | [#3150](https://github.com/vercel-labs/skills/issues/3150) | Request skills.sh listing: 316285964/my-skills-collection (2 skills) | 开启 |
 | vercel-labs/skills | [#3154](https://github.com/vercel-labs/skills/issues/3154) | Request skills.sh listing: tianya-digital-human-koubo | 开启 |
 | vercel-labs/skills | [#3166](https://github.com/vercel-labs/skills/issues/3166) | Request skills.sh listing: tianya-skill-doctor | 开启 |
+| vercel-labs/skills | [#3215](https://github.com/vercel-labs/skills/issues/3215) | Request skills.sh listing: free-stock-downloader | 开启 |
 | ComposioHQ/awesome-claude-skills | [#2577](https://github.com/ComposioHQ/awesome-claude-skills/issues/2577) | Skill submission: ai-due-diligence-report | 开启 |
 | ComposioHQ/awesome-claude-skills | [#2578](https://github.com/ComposioHQ/awesome-claude-skills/issues/2578) | Skill submission: xiaohongshu-content-calendar | 开启 |
 | ComposioHQ/awesome-claude-skills | [#2580](https://github.com/ComposioHQ/awesome-claude-skills/issues/2580) | Skill submission: tianya-digital-human-koubo | 开启 |
