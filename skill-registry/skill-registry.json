@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20 22:22 +08:00",
+  "updated_at": "2026-12-21 10:55 +08:00",
   "accounts": {
     "github": "316285964",
     "skillhub": "user_a2dd11c0",
@@ -24,22 +24,22 @@
           "status": "live",
           "version": "1.1.1",
           "url": "https://skillhub.cn/skills/tianya-skill-doctor",
-          "downloads": 17,
+          "downloads": 19,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "clawhub": {
           "status": "live",
           "version": "1.1.1",
           "url": "https://clawhub.ai/316285964/skills/tianya-skill-doctor",
-          "downloads": 79,
+          "downloads": 87,
           "installs": 1,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue）",
+          "status": "排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3166"
         },
         "awesome_claude_skills": {
@@ -84,10 +84,10 @@
           "status": "live",
           "version": "1.0.3",
           "url": "https://skillhub.cn/skills/tianya-digital-human-koubo",
-          "downloads": 74,
+          "downloads": 77,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "clawhub": {
           "status": "扫描失败待重跑",
@@ -96,11 +96,11 @@
           "downloads": 0,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "detail": "1.0.3/1.0.4 两次 clawscan failed（scanner_incomplete，非内容问题）；已提 issue #5326 请平台重跑"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue）",
+          "status": "排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3154"
         },
         "awesome_claude_skills": {
@@ -140,22 +140,22 @@
           "status": "live",
           "version": "0.1.0",
           "url": "https://skillhub.cn/skills/xiaohongshu-content-calendar",
-          "downloads": 17,
+          "downloads": 19,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "clawhub": {
           "status": "live",
           "version": "0.1.0",
           "url": "https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar",
-          "downloads": 83,
+          "downloads": 91,
           "installs": 2,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue，合集仓库）",
+          "status": "排队索引（#3150 antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3150"
         },
         "awesome_claude_skills": {
@@ -195,22 +195,22 @@
           "status": "live",
           "version": "0.1.0",
           "url": "https://skillhub.cn/skills/ai-due-diligence-report",
-          "downloads": 13,
+          "downloads": 15,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "clawhub": {
           "status": "live",
           "version": "0.1.0",
           "url": "https://clawhub.ai/316285964/skills/ai-due-diligence-report",
-          "downloads": 84,
+          "downloads": 91,
           "installs": 2,
           "stars": 0,
-          "checked_at": "2026-12-20"
+          "checked_at": "2026-12-21"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue，合集仓库）",
+          "status": "排队索引（#3150 antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3150"
         },
         "awesome_claude_skills": {
@@ -248,24 +248,24 @@
           "status": "live",
           "version": "1.0.2",
           "url": "https://skillhub.cn/skills/free-stock-downloader",
-          "downloads": 2,
+          "downloads": 5,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "detail": "2026-12-20 提交并过审：skillId 382379 / versionId 629885，安全审核 benign"
         },
         "clawhub": {
           "status": "live",
           "version": "1.0.2",
           "url": "https://clawhub.ai/316285964/skills/free-stock-downloader",
-          "downloads": 48,
+          "downloads": 63,
           "installs": 1,
           "stars": 0,
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "detail": "2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue）",
+          "status": "排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3215"
         },
         "workbuddy": {
@@ -309,24 +309,24 @@
           "status": "已上线",
           "version": "1.2.1",
           "url": "https://skillhub.cn/skills/magpie-a6api-setup",
-          "downloads": 4,
+          "downloads": 7,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "detail": "2026-12-20 16:15 提交、17:26 过审上线；19:25 复核下载 2；22:06 复核 downloads=4（与 WorkBuddy 客户端技能市场显示的下载量 4 完全一致，客户端内置市场直连 api.skillhub.cn）；skillId 382438 / versionId 629980，fileCount 10；Keen 与 Sanbu 安全报告均 benign；线上包（382438/1.2.1.zip）与干净版 v6 的 10 个文件逐字节一致（线上包另含 _meta.json）"
         },
         "clawhub": {
           "status": "已上线",
           "version": "1.2.1",
           "url": "https://clawhub.ai/316285964/skills/magpie-a6api-setup",
-          "downloads": 42,
+          "downloads": 65,
           "installs": 0,
           "stars": 0,
-          "checked_at": "2026-12-20",
+          "checked_at": "2026-12-21",
           "detail": "2026-12-20 19:29 通过 clawhub CLI 提交，随即 stage=published（clawscan/trufflehog 通过）；versionId k977dmbhsfm0ag79h7nv6385j58mfrxy，fileCount 10；topics：claude-skills, agent-skills, llm-api, client-config, magpie"
         },
         "skills_sh": {
-          "status": "未收录（已提 issue）",
+          "status": "排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404）",
           "issue": "https://github.com/vercel-labs/skills/issues/3219"
         },
         "awesome_claude_skills": {
@@ -374,67 +374,78 @@
       "repo": "openclaw/clawhub",
       "number": 5326,
       "title": "Retry ClawScan for @316285964/tianya-digital-human-koubo 1.0.4: scanner_incomplete",
-      "url": "https://github.com/openclaw/clawhub/issues/5326"
+      "url": "https://github.com/openclaw/clawhub/issues/5326",
+      "status": "开启（仅 clawsweeper bot 回复，待人工）"
     },
     {
       "repo": "vercel-labs/skills",
       "number": 3150,
       "title": "Request skills.sh listing: 316285964/my-skills-collection (2 skills)",
-      "url": "https://github.com/vercel-labs/skills/issues/3150"
+      "url": "https://github.com/vercel-labs/skills/issues/3150",
+      "status": "开启·antfu 已打 indexing 标（12-21 10:40）"
     },
     {
       "repo": "vercel-labs/skills",
       "number": 3154,
       "title": "Request skills.sh listing: tianya-digital-human-koubo",
-      "url": "https://github.com/vercel-labs/skills/issues/3154"
+      "url": "https://github.com/vercel-labs/skills/issues/3154",
+      "status": "开启·antfu 已打 indexing 标（12-21 10:40）"
     },
     {
       "repo": "vercel-labs/skills",
       "number": 3166,
       "title": "Request skills.sh listing: tianya-skill-doctor",
-      "url": "https://github.com/vercel-labs/skills/issues/3166"
+      "url": "https://github.com/vercel-labs/skills/issues/3166",
+      "status": "开启·antfu 已打 indexing 标（12-21 10:40）"
     },
     {
       "repo": "vercel-labs/skills",
       "number": 3215,
       "title": "Request skills.sh listing: free-stock-downloader",
-      "url": "https://github.com/vercel-labs/skills/issues/3215"
+      "url": "https://github.com/vercel-labs/skills/issues/3215",
+      "status": "开启·antfu 已打 indexing 标（12-21 10:40）"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
       "number": 2577,
       "title": "Skill submission: ai-due-diligence-report",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2577"
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2577",
+      "status": "开启（无回应）"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
       "number": 2578,
       "title": "Skill submission: xiaohongshu-content-calendar",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2578"
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2578",
+      "status": "开启（无回应）"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
       "number": 2580,
       "title": "Skill submission: tianya-digital-human-koubo",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2580"
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2580",
+      "status": "开启（无回应）"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
       "number": 2584,
       "title": "Skill submission: tianya-skill-doctor",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2584"
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2584",
+      "status": "开启（无回应）"
     },
     {
       "repo": "vercel-labs/skills",
       "number": 3219,
       "title": "Request skills.sh listing: magpie-a6api-setup (天涯AI大模型接入助手)",
-      "url": "https://github.com/vercel-labs/skills/issues/3219"
+      "url": "https://github.com/vercel-labs/skills/issues/3219",
+      "status": "开启·antfu 已打 indexing 标（12-21 10:40）"
     },
     {
       "repo": "ComposioHQ/awesome-claude-skills",
       "number": 2598,
       "title": "Skill submission: magpie-a6api-setup (天涯AI大模型接入助手)",
-      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2598"
+      "url": "https://github.com/ComposioHQ/awesome-claude-skills/issues/2598",
+      "status": "开启（无回应）"
     }
   ]
 }

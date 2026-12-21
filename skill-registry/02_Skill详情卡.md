@@ -1,6 +1,6 @@
 # 我的 Skill 详情卡
 
-> 更新时间：2026-12-20 22:22 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
+> 更新时间：2026-12-21 10:55 +08:00｜每个 Skill 一张卡：是什么、在哪、什么版本、数据如何、还差什么
 
 ## 1. 天涯技能上架体检器（`tianya-skill-doctor`）
 
@@ -11,9 +11,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.1.1 | [tianya-skill-doctor](https://github.com/316285964/tianya-skill-doctor)（`SKILL.md`，分支 `main`） | — |
-| SkillHub | live | 1.1.1 | https://skillhub.cn/skills/tianya-skill-doctor | 下载 17 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 1.1.1 | https://clawhub.ai/316285964/skills/tianya-skill-doctor | 下载 79 / 安装 1 / 星标 0（2026-12-20） |
-| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3166 | — |
+| SkillHub | live | 1.1.1 | https://skillhub.cn/skills/tianya-skill-doctor | 下载 19 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | live | 1.1.1 | https://clawhub.ai/316285964/skills/tianya-skill-doctor | 下载 87 / 安装 1 / 星标 0（2026-12-21） |
+| skills.sh | 排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3166 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2584 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\skill-doctor`
@@ -30,9 +30,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.0.3 | [tianya-digital-human-koubo](https://github.com/316285964/tianya-digital-human-koubo)（`SKILL.md`，分支 `master`） | — |
-| SkillHub | live | 1.0.3 | https://skillhub.cn/skills/tianya-digital-human-koubo | 下载 74 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | 扫描失败待重跑；1.0.3/1.0.4 两次 clawscan failed（scanner_incomplete，非内容问题）；已提 issue #5326 请平台重跑 | 1.0.4 | https://clawhub.ai/316285964/skills/tianya-digital-human-koubo | 下载 0 / 安装 0 / 星标 0（2026-12-20） |
-| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3154 | — |
+| SkillHub | live | 1.0.3 | https://skillhub.cn/skills/tianya-digital-human-koubo | 下载 77 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | 扫描失败待重跑；1.0.3/1.0.4 两次 clawscan failed（scanner_incomplete，非内容问题）；已提 issue #5326 请平台重跑 | 1.0.4 | https://clawhub.ai/316285964/skills/tianya-digital-human-koubo | 下载 0 / 安装 0 / 星标 0（2026-12-21） |
+| skills.sh | 排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3154 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2580 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\天涯·数字人口播\tianya-digital-human-koubo`
@@ -48,9 +48,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 0.1.0 | [xiaohongshu-content-skill](https://github.com/316285964/xiaohongshu-content-skill)（`skills/xiaohongshu-content-calendar/SKILL.md`，分支 `master`） | — |
-| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/xiaohongshu-content-calendar | 下载 17 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar | 下载 83 / 安装 2 / 星标 0（2026-12-20） |
-| skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
+| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/xiaohongshu-content-calendar | 下载 19 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/xiaohongshu-content-calendar | 下载 91 / 安装 2 / 星标 0（2026-12-21） |
+| skills.sh | 排队索引（#3150 antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2578 | — |
 
 - **本地最新位置**：`以 GitHub 为准`
@@ -66,9 +66,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 0.1.0 | [ai-due-diligence-skill](https://github.com/316285964/ai-due-diligence-skill)（`skills/ai-due-diligence-report/SKILL.md`，分支 `master`） | — |
-| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/ai-due-diligence-report | 下载 13 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/ai-due-diligence-report | 下载 84 / 安装 2 / 星标 0（2026-12-20） |
-| skills.sh | 未收录（已提 issue，合集仓库） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
+| SkillHub | live | 0.1.0 | https://skillhub.cn/skills/ai-due-diligence-report | 下载 15 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | live | 0.1.0 | https://clawhub.ai/316285964/skills/ai-due-diligence-report | 下载 91 / 安装 2 / 星标 0（2026-12-21） |
+| skills.sh | 排队索引（#3150 antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3150 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2577 | — |
 
 - **本地最新位置**：`以 GitHub 为准`
@@ -84,10 +84,10 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.0.2 | [free-stock-downloader](https://github.com/316285964/free-stock-downloader)（`SKILL.md`，分支 `main`） | — |
-| SkillHub | live；2026-12-20 提交并过审：skillId 382379 / versionId 629885，安全审核 benign | 1.0.2 | https://skillhub.cn/skills/free-stock-downloader | 下载 2 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | live；2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a | 1.0.2 | https://clawhub.ai/316285964/skills/free-stock-downloader | 下载 48 / 安装 1 / 星标 0（2026-12-20） |
+| SkillHub | live；2026-12-20 提交并过审：skillId 382379 / versionId 629885，安全审核 benign | 1.0.2 | https://skillhub.cn/skills/free-stock-downloader | 下载 5 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | live；2026-12-20 提交并过审：versionId k97fd2efrm8k0d50yjceg86ngx8mf67a | 1.0.2 | https://clawhub.ai/316285964/skills/free-stock-downloader | 下载 63 / 安装 1 / 星标 0（2026-12-21） |
 | WorkBuddy | 已上架；作者后台数据：使用量 21 / 下载量 6；分享页一句话简介「中文地名直接搜、每张图带出处台账、md5 去重、真解码校验（无解码器时诚实降级留痕）」；技能 ID os_1f794de915ca7332，分类 效率工具，免费 | 1.0.2 | https://www.workbuddy.cn/share/asset?extra_from=&resource_type=link&shareCode=cs261220jlX7rSHYFInq31JWhQUqZy&share_way=link&sig=Hy1A8vkbuBGd7agh | 使用 21 / 下载 6（2026-12-20） |
-| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3215 | — |
+| skills.sh | 排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3215 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\免费素材下载器_上架\free-stock-downloader-v1.0.2.zip`
 - **上架版归档**：`上架版\free-stock-downloader\free-stock-downloader-v1.0.2.zip`（v1.0.2，28 个文件，64,138 B，SHA256 `4a8b911f77a9…`）
@@ -102,9 +102,9 @@
 | 渠道 | 状态 | 版本 | 链接 | 数据 |
 |---|---|---|---|---|
 | GitHub | 已推送 | 1.2.1 | [magpie-a6api-setup](https://github.com/316285964/magpie-a6api-setup)（`SKILL.md`，分支 `main`） | — |
-| SkillHub | 已上线；2026-12-20 16:15 提交、17:26 过审上线；19:25 复核下载 2；22:06 复核 downloads=4（与 WorkBuddy 客户端技能市场显示的下载量 4 完全一致，客户端内置市场直连 api.skillhub.cn）；skillId 382438 / versionId 629980，fileCount 10；Keen 与 Sanbu 安全报告均 benign；线上包（382438/1.2.1.zip）与干净版 v6 的 10 个文件逐字节一致（线上包另含 _meta.json） | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 4 / 安装 0 / 星标 0（2026-12-20） |
-| ClawHub | 已上线；2026-12-20 19:29 通过 clawhub CLI 提交，随即 stage=published（clawscan/trufflehog 通过）；versionId k977dmbhsfm0ag79h7nv6385j58mfrxy，fileCount 10；topics：claude-skills, agent-skills, llm-api, client-config, magpie | 1.2.1 | https://clawhub.ai/316285964/skills/magpie-a6api-setup | 下载 42 / 安装 0 / 星标 0（2026-12-20） |
-| skills.sh | 未收录（已提 issue） | — | https://github.com/vercel-labs/skills/issues/3219 | — |
+| SkillHub | 已上线；2026-12-20 16:15 提交、17:26 过审上线；19:25 复核下载 2；22:06 复核 downloads=4（与 WorkBuddy 客户端技能市场显示的下载量 4 完全一致，客户端内置市场直连 api.skillhub.cn）；skillId 382438 / versionId 629980，fileCount 10；Keen 与 Sanbu 安全报告均 benign；线上包（382438/1.2.1.zip）与干净版 v6 的 10 个文件逐字节一致（线上包另含 _meta.json） | 1.2.1 | https://skillhub.cn/skills/magpie-a6api-setup | 下载 7 / 安装 0 / 星标 0（2026-12-21） |
+| ClawHub | 已上线；2026-12-20 19:29 通过 clawhub CLI 提交，随即 stage=published（clawscan/trufflehog 通过）；versionId k977dmbhsfm0ag79h7nv6385j58mfrxy，fileCount 10；topics：claude-skills, agent-skills, llm-api, client-config, magpie | 1.2.1 | https://clawhub.ai/316285964/skills/magpie-a6api-setup | 下载 65 / 安装 0 / 星标 0（2026-12-21） |
+| skills.sh | 排队索引（antfu 已打 indexing 标 12-21 10:40；详情页仍 404） | — | https://github.com/vercel-labs/skills/issues/3219 | — |
 | awesome-claude-skills | 未收录（issue 开启） | — | https://github.com/ComposioHQ/awesome-claude-skills/issues/2598 | — |
 
 - **本地最新位置**：`C:\Users\Administrator\Desktop\中转站\技能上架工具\magpie-a6api-setup`
